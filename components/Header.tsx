@@ -1,0 +1,5 @@
+'use client';
+import Link from 'next/link';
+import { ShoppingBag, Menu, Instagram } from 'lucide-react';
+import { useCart } from './cart-context';
+export default function Header(){ const {count}=useCart(); return <header className="site-header"><div className="announcement">Handcrafted details for life's most beautiful celebrations</div><nav className="nav wrap"><Link href="/" className="brand"><span className="brand-mark">c</span><span>craftidious<small>THOUGHTFUL GIFTS · BEAUTIFUL MOMENTS</small></span></Link><div className="nav-links"><Link href="/shop">Shop</Link><a href="/#collections">Collections</a><a href="/#story">Our story</a><a href="/#contact">Contact</a></div><div className="nav-actions"><a aria-label="Instagram" href="https://www.instagram.com/craftidious_1521/" target="_blank"><Instagram size={19}/></a><Link href="/cart" className="cart-link"><ShoppingBag size={19}/><span>Bag ({count})</span></Link><button className="mobile-menu" aria-label="Menu"><Menu/></button></div></nav></header> }

@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js build output
+.next/
+out/
+
+# Environment variables
+.env
+.env*.local
+
+# Reference archive (keep out of repo)
+saveweb2zip-com-thebombaystore-com/
+saveweb2zip-com-thebombaystore-com.zip
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+next-env.d.ts

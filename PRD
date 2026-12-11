@@ -1,0 +1,289 @@
+# CRAFTIDIOUS — Website Product Requirements Document
+
+**Project:** Craftidious Official Website  
+**Product:** Premium Handcrafted Gifting & Decoration Ecommerce Website  
+**Version:** 1.0  
+**Platform:** Responsive Web Application  
+**Primary Market:** India  
+**Business:** Craftidious, founded by Priyanshi and Pooja
+
+## 1. Product Overview
+
+Craftidious is a handcrafted gifting and celebration-decoration brand specializing in wedding trousseau packing, wedding favours, return gifts, festive decorations, torans, hangings and customized gifts.
+
+The objective is to establish a premium digital storefront that communicates the brand's craftsmanship, showcases its product collections and allows customers to discover and purchase products.
+
+The website should communicate:
+
+- Creativity
+- Personalization
+- Indian traditions
+- Craftsmanship
+- Premium gifting experiences
+
+## 2. Product Objectives
+
+1. Establish an independent digital presence for Craftidious.
+2. Showcase products through high-quality photography.
+3. Enable customers to browse products by category and occasion.
+4. Facilitate online product purchases.
+5. Generate enquiries for customized and bulk orders.
+6. Build brand trust through storytelling and social proof.
+7. Create a foundation for future digital marketing and SEO.
+
+## 3. Target Audience
+
+### Primary audience
+
+- Brides and families planning weddings.
+- Individuals purchasing wedding return gifts.
+- Customers organizing engagement and baby shower celebrations.
+- People shopping for traditional Indian festive decorations.
+
+### Secondary audience
+
+- Corporate gifting buyers.
+- Event planners and wedding planners.
+- Customers looking for personalized gifts.
+- Customers purchasing festive home decorations.
+
+## 4. Design Requirements
+
+### Brand personality
+
+Elegant, warm, artistic, minimal, feminine and premium.
+
+### Design system
+
+| Element | Specification |
+|---|---|
+| Primary background | #FAF7F2 |
+| Secondary background | #EDE4DA |
+| Primary accent | #C99F98 |
+| Secondary accent | #B77D6B |
+| Heading colour | #493A35 |
+| Body colour | #292725 |
+| Heading font | Playfair Display |
+| Body font | DM Sans |
+
+### UI principles
+
+- Minimalist editorial layout.
+- High-quality product imagery.
+- Generous whitespace.
+- Subtle transitions and hover interactions.
+- Consistent spacing and typography.
+- Mobile-first responsive design.
+- No excessive shadows, gradients or decorative elements.
+
+## 5. Homepage Requirements
+
+### Section 1: Announcement Bar
+A small announcement area for promotions, shipping information or new collections.
+
+### Section 2: Navigation
+- Brand logo.
+- Home.
+- Shop.
+- Collections.
+- Our Story.
+- Contact.
+- Search icon.
+- Account icon.
+- Shopping bag with cart count.
+
+### Section 3: Hero Section
+- Large editorial product photograph.
+- Headline: "Gifts that make moments unforgettable."
+- Supporting description.
+- Primary CTA: Explore Collections.
+- Secondary CTA: Discover Our Story.
+
+### Section 4: Shop by Collection
+
+Four primary collections:
+1. Wedding & Trousseau
+2. Return Gifts & Favours
+3. Festive Decorations
+4. Personalized Celebration Gifts
+
+Each collection should feature a large image, title and clickable navigation.
+
+### Section 5: Featured Products
+
+Display 4–8 products.
+
+Each product card should contain:
+- Product image.
+- Product name.
+- Price.
+- Optional sale price.
+- Quick-view or product detail action.
+- Add-to-cart functionality.
+
+### Section 6: Brand Story
+
+Headline: "Every little detail tells a story."
+
+Brief introduction to Craftidious and its handcrafted products.
+
+CTA: Discover Our Story.
+
+### Section 7: Craftsmanship
+
+Show actual behind-the-scenes photographs, product-making processes and packaging.
+
+### Section 8: Testimonials
+
+Display genuine customer feedback, if available.
+
+### Section 9: Custom Orders CTA
+
+Headline: "Let's make it personal."
+
+Description about personalized wedding gifts, bulk orders and customized decorations.
+
+CTA: Enquire on WhatsApp.
+
+### Section 10: Instagram Gallery
+
+Display selected Instagram product photographs with links to the original profile.
+
+### Section 11: Footer
+
+- Logo and tagline.
+- Quick navigation.
+- Shop categories.
+- Contact information.
+- Instagram link.
+- WhatsApp contact.
+- Privacy policy.
+- Terms and conditions.
+- Shipping and returns policies.
+
+## 6. Ecommerce Requirements
+
+The initial homepage should be designed to support a complete ecommerce experience.
+
+### Product catalogue
+- Product categories.
+- Product images.
+- Product descriptions.
+- Price and discount.
+- Product variants.
+- Availability status.
+
+### Shopping cart
+- Add and remove products.
+- Update quantities.
+- Calculate subtotal.
+- Display cart count.
+- Persist cart between sessions.
+
+### Checkout
+- Customer information.
+- Shipping address.
+- Order summary.
+- Shipping charges.
+- Discount codes.
+- Online payment.
+- Order confirmation.
+
+### Custom orders
+Customized products may require a separate enquiry flow rather than standard checkout.
+
+## 7. Functional Requirements for Initial MVP
+
+The first development milestone is the homepage.
+
+It must include:
+- Responsive navigation.
+- Functional category links.
+- Hero CTA.
+- Product collection section.
+- Featured product cards.
+- About section.
+- WhatsApp enquiry CTA.
+- Instagram link.
+- Footer navigation.
+- Mobile navigation menu.
+
+The initial implementation may use sample product data, clearly marked as demonstration content. It must not represent invented prices, reviews or availability as genuine business information.
+
+## 8. Non-Functional Requirements
+
+- Mobile, tablet and desktop compatibility.
+- Fast image loading.
+- Optimized image formats.
+- Accessible colour contrast.
+- Semantic HTML.
+- SEO-friendly page structure.
+- Reusable React components.
+- Maintainable project architecture.
+- Secure handling of customer and payment data.
+
+## 9. Success Metrics
+
+| Metric | Purpose |
+|---|---|
+| Website visitors | Traffic acquisition |
+| Product views | Product discovery |
+| Add-to-cart rate | Shopping intent |
+| Checkout conversion | Purchase completion |
+| Purchase conversion | Revenue generation |
+| WhatsApp enquiries | Custom order leads |
+| Average order value | Revenue quality |
+
+## 10. Scope and Development Phases
+
+**Phase 1 — Design and Homepage**
+- Establish visual identity.
+- Develop responsive homepage.
+- Create reusable components.
+- Add sample product data.
+
+**Phase 2 — Product Catalogue**
+- Category pages.
+- Product detail pages.
+- Product filtering and search.
+
+**Phase 3 — Ecommerce**
+- Cart.
+- Customer accounts.
+- Checkout.
+- Payment gateway.
+
+**Phase 4 — Administration**
+- Product management.
+- Order management.
+- Inventory management.
+
+**Phase 5 — Launch**
+- SEO.
+- Analytics.
+- Performance testing.
+- Domain connection.
+- Production deployment.
+
+## 11. Out of Scope for Initial Milestone
+
+- Live payment processing.
+- Production authentication.
+- Real inventory synchronization.
+- Shipping provider integration.
+- Automated marketing campaigns.
+
+These will be developed in later phases.
+
+## 12. Acceptance Criteria
+
+The initial homepage is accepted when:
+
+1. The website follows the approved Craftidious design system.
+2. All major homepage sections are implemented.
+3. Layout works across mobile, tablet and desktop.
+4. Navigation and CTAs function correctly.
+5. Product cards render consistently.
+6. Images are optimized and correctly cropped.
+7. No broken links or obvious layout errors remain.
+8. The website looks polished with realistic content and imagery.

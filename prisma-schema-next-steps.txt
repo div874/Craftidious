@@ -1,0 +1,17 @@
+Recommended Prisma entities for the production phase:
+
+User(id, name, email, passwordHash/adapter fields, role, createdAt)
+Address(id, userId, name, phone, line1, line2, city, state, postalCode, country, isDefault)
+Category(id, name, slug, description, image, sortOrder, active)
+Product(id, name, slug, sku, description, pricePaise, compareAtPricePaise, stock, active, featured, categoryId, createdAt, updatedAt)
+ProductImage(id, productId, url, alt, sortOrder)
+ProductVariant(id, productId, name, value, sku, priceDeltaPaise, stock)
+Cart(id, userId/sessionId, updatedAt)
+CartItem(id, cartId, productId, variantId, quantity)
+Order(id, userId, orderNumber, status, subtotalPaise, shippingPaise, taxPaise, totalPaise, addressSnapshot, paymentStatus, createdAt)
+OrderItem(id, orderId, productId, productNameSnapshot, skuSnapshot, unitPricePaise, quantity)
+Payment(id, orderId, provider, providerOrderId, providerPaymentId, status, amountPaise, verifiedAt)
+Coupon(id, code, discountType, discountValue, startsAt, endsAt, usageLimit, active)
+InventoryMovement(id, productId, quantityDelta, reason, orderId, createdAt)
+
+Store money as integer paise, not floating-point rupees. Verify payment signatures on the server and treat webhooks idempotently.
